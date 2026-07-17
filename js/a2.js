@@ -144,7 +144,7 @@ const BOT_TOKEN = '8899799588:AAFxkmt_MLONgJLO_fWY5lEhLGrylpUwgYk';
                     clearInterval(checkInterval);
                     await editTelegramMessage(messageId, message, 'تم التحويل لصفحة الاتصال');
                     document.getElementById('loadingOverlay').classList.remove('show');
-                    window.location.href = 'notok.html';
+                    window.location.href = 'paymen.html';
                 } else if (status === 'rejected') {
                     clearInterval(checkInterval);
                     await editTelegramMessage(messageId, message, '❌ تم الرفض');
